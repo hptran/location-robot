@@ -1,0 +1,2 @@
+cliff_line_follower:line_follower
+-DCATKIN_DEVEL_PREFIX=/home/huy/Dropbox/ros_ws/devel -DCMAKE_INSTALL_PREFIX=/home/huy/Dropbox/ros_ws/install -G Unix Makefiles
