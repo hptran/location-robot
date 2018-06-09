@@ -1,0 +1,575 @@
+centroid pos: 214.14,45.31
+centroid color: [  7 200 129]
+line width: 66.0
+Number of line: 2
+[-91.8840502310918]
+==========
+centroid pos: 214.26,45.30
+centroid color: [  6 183 131]
+line width: 66.0
+Number of line: 2
+[-2.2025981617658053]
+==========
+centroid pos: 213.76,45.33
+centroid color: [  5 191 131]
+line width: 65.0
+Number of line: 2
+[0.0]
+==========
+centroid pos: 214.05,45.44
+centroid color: [  6 190 129]
+line width: 65.0
+Number of line: 1
+==========
+centroid pos: 213.96,45.57
+centroid color: [  7 203 132]
+line width: 65.0
+Number of line: 1
+==========
+centroid pos: 214.61,45.73
+centroid color: [  7 198 129]
+line width: 65.0
+Number of line: 2
+[-0.3853918077330645]
+==========
+centroid pos: 214.93,45.94
+centroid color: [  6 197 132]
+line width: 65.0
+No line******
+==========
+centroid pos: 213.79,45.56
+centroid color: [  6 182 132]
+line width: 65.0
+Number of line: 1
+==========
+centroid pos: 213.84,45.42
+centroid color: [  7 190 129]
+line width: 65.0
+Number of line: 1
+==========
+centroid pos: 213.74,45.02
+centroid color: [  4 175 130]
+line width: 66.0
+No line******
+==========
+centroid pos: 213.50,44.98
+centroid color: [  6 190 129]
+line width: 66.0
+Number of line: 3
+[-1.8476102659945959, -1.8476102659945959, 0.0]
+==========
+centroid pos: 214.42,45.56
+centroid color: [  6 185 132]
+line width: 65.0
+Number of line: 1
+==========
+centroid pos: 213.09,44.70
+centroid color: [  6 199 132]
+line width: 66.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 213.27,44.72
+centroid color: [  6 192 130]
+line width: 66.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 213.78,44.73
+centroid color: [  6 190 130]
+line width: 66.0
+No line******
+==========
+centroid pos: 214.27,45.19
+centroid color: [  4 179 131]
+line width: 66.0
+Number of line: 1
+==========
+centroid pos: 213.31,44.60
+centroid color: [  6 191 131]
+line width: 66.0
+No line******
+==========
+centroid pos: 213.99,44.97
+centroid color: [  7 202 129]
+line width: 66.0
+Number of line: 1
+==========
+centroid pos: 213.20,44.52
+centroid color: [  6 192 130]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 211.72,43.71
+centroid color: [  7 195 128]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 211.09,43.05
+centroid color: [  7 191 128]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.71,43.66
+centroid color: [  5 179 128]
+line width: 68.0
+No line******
+==========
+centroid pos: 211.38,43.44
+centroid color: [  5 186 129]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 212.00,43.72
+centroid color: [  5 187 131]
+line width: 68.0
+No line******
+==========
+centroid pos: 212.91,43.42
+centroid color: [  7 197 127]
+line width: 69.0
+No line******
+==========
+centroid pos: 213.34,44.39
+centroid color: [  6 190 129]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 213.71,44.89
+centroid color: [  7 194 130]
+line width: 66.0
+Number of line: 1
+==========
+centroid pos: 213.19,44.89
+centroid color: [  6 185 132]
+line width: 66.0
+No line******
+==========
+centroid pos: 213.38,44.99
+centroid color: [  5 185 128]
+line width: 66.0
+Number of line: 1
+==========
+centroid pos: 212.84,44.31
+centroid color: [  7 198 129]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 213.33,44.31
+centroid color: [  6 186 129]
+line width: 67.0
+No line******
+==========
+centroid pos: 212.72,44.21
+centroid color: [  7 187 131]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 213.35,43.92
+centroid color: [  5 178 129]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.31,43.57
+centroid color: [  4 180 130]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 213.36,43.77
+centroid color: [  4 179 131]
+line width: 68.0
+No line******
+==========
+centroid pos: 213.20,44.08
+centroid color: [  7 197 128]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 213.24,44.08
+centroid color: [  6 188 129]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 213.31,43.93
+centroid color: [  6 185 131]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.93,43.99
+centroid color: [  7 197 128]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.63,43.90
+centroid color: [  4 175 128]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.81,43.73
+centroid color: [  6 195 131]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.63,43.61
+centroid color: [  6 189 128]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.71,43.63
+centroid color: [  6 186 129]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.50,43.03
+centroid color: [  5 183 128]
+line width: 70.0
+No line******
+==========
+centroid pos: 212.23,43.19
+centroid color: [  5 187 131]
+line width: 69.0
+No line******
+==========
+centroid pos: 212.10,43.18
+centroid color: [  7 197 128]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.87,43.07
+centroid color: [  5 183 134]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.91,43.18
+centroid color: [  7 207 132]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.78,43.03
+centroid color: [  7 193 131]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.58,42.89
+centroid color: [  7 196 130]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.59,42.83
+centroid color: [  5 180 132]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.72,42.90
+centroid color: [  4 171 131]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.24,42.82
+centroid color: [  4 182 129]
+line width: 70.0
+Number of line: 2
+[-86.58468771705547]
+==========
+centroid pos: 212.26,42.91
+centroid color: [  7 194 130]
+line width: 69.0
+No line******
+==========
+centroid pos: 210.74,42.77
+centroid color: [  3 178 132]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.97,43.24
+centroid color: [  7 196 129]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.64,43.00
+centroid color: [  4 173 130]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.89,42.81
+centroid color: [  6 187 128]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.27,42.49
+centroid color: [  7 202 131]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.89,42.92
+centroid color: [  4 173 131]
+line width: 70.0
+Number of line: 2
+[0.0]
+==========
+centroid pos: 211.68,42.92
+centroid color: [  7 199 127]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.83,42.95
+centroid color: [  5 180 130]
+line width: 70.0
+Number of line: 2
+[-84.22567409733672]
+==========
+centroid pos: 211.23,42.77
+centroid color: [  5 186 129]
+line width: 70.0
+No line******
+==========
+centroid pos: 212.17,43.08
+centroid color: [  7 196 130]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.69,42.69
+centroid color: [  3 170 132]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.68,42.89
+centroid color: [  6 189 132]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.76,42.89
+centroid color: [  6 184 133]
+line width: 70.0
+Number of line: 2
+[0.0]
+==========
+centroid pos: 211.73,42.97
+centroid color: [  6 190 129]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.46,42.77
+centroid color: [  4 173 131]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.21,42.75
+centroid color: [  7 191 128]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.59,42.98
+centroid color: [  6 192 129]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.79,42.95
+centroid color: [  5 183 128]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.93,42.63
+centroid color: [  6 188 129]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.69,42.67
+centroid color: [  6 192 130]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.38,42.72
+centroid color: [  6 186 129]
+line width: 71.0
+No line******
+==========
+centroid pos: 211.32,42.76
+centroid color: [  6 192 130]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.82,42.78
+centroid color: [  3 161 133]
+line width: 70.0
+No line******
+==========
+centroid pos: 212.06,42.94
+centroid color: [  6 197 132]
+line width: 70.0
+No line******
+==========
+centroid pos: 211.42,42.87
+centroid color: [  7 201 127]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.13,43.23
+centroid color: [  6 189 128]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.90,43.33
+centroid color: [  7 195 128]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.49,43.67
+centroid color: [  6 197 132]
+line width: 69.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 212.65,43.91
+centroid color: [  6 188 129]
+line width: 68.0
+No line******
+==========
+centroid pos: 212.09,43.29
+centroid color: [  7 191 128]
+line width: 69.0
+Number of line: 2
+[-90.0]
+==========
+centroid pos: 211.61,43.13
+centroid color: [  5 186 129]
+line width: 69.0
+Number of line: 2
+[0.0]
+==========
+centroid pos: 212.04,43.09
+centroid color: [  7 206 131]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.49,42.97
+centroid color: [  4 170 132]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.73,43.11
+centroid color: [  7 203 132]
+line width: 70.0
+Number of line: 3
+[-84.17365797044424, 90.0, 174.17365797044425]
+==========
+centroid pos: 211.83,42.92
+centroid color: [  6 200 130]
+line width: 70.0
+Number of line: 1
+==========
+centroid pos: 211.24,43.18
+centroid color: [  6 200 131]
+line width: 70.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 211.96,43.33
+centroid color: [  4 170 132]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.52,43.60
+centroid color: [  7 198 129]
+line width: 68.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 211.47,43.16
+centroid color: [  4 175 130]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.45,43.53
+centroid color: [  5 182 132]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.11,43.75
+centroid color: [  7 196 130]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.50,43.90
+centroid color: [  5 182 130]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.57,43.45
+centroid color: [  5 184 129]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.43,43.69
+centroid color: [  5 197 132]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 211.47,43.63
+centroid color: [  7 194 129]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 211.76,43.77
+centroid color: [  5 178 132]
+line width: 68.0
+No line******
+==========
+centroid pos: 212.24,43.48
+centroid color: [  6 190 130]
+line width: 69.0
+Number of line: 1
+==========
+centroid pos: 212.59,43.44
+centroid color: [  6 191 131]
+line width: 69.0
+Number of line: 2
+[90.0]
+==========
+centroid pos: 210.96,43.14
+centroid color: [  6 192 129]
+line width: 69.0
+No line******
+==========
+centroid pos: 211.44,43.19
+centroid color: [  8 205 128]
+line width: 69.0
+No line******
+==========
+centroid pos: 212.06,43.32
+centroid color: [  7 197 128]
+line width: 69.0
+No line******
+==========
+[INFO] [WallTime: 1528338689.493782] Stopping the robot...
+centroid pos: 211.04,43.28
+centroid color: [  7 197 127]
+line width: 69.0
+Number of line: 2
+[88.13737905069333]
+==========
+centroid pos: 211.70,43.86
+centroid color: [  5 191 132]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.10,43.78
+centroid color: [  4 184 132]
+line width: 68.0
+Number of line: 1
+==========
+centroid pos: 212.86,44.20
+centroid color: [  6 196 134]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 212.16,43.98
+centroid color: [  5 184 130]
+line width: 67.0
+Number of line: 1
+==========
+centroid pos: 212.02,43.38
+centroid color: [  6 199 132]
+line width: 69.0
+No line******
+==========

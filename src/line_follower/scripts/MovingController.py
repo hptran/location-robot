@@ -11,8 +11,9 @@ from math import radians
 
 
 class MovingController:
-	def __init__(self,rate=None):
+	def __init__(self,rate=None,debug=False):
 		self.rate       = rate
+		self.debug      = debug
 		self.twist      = Twist()
 		self.vel_pub    = rospy.Publisher('cmd_vel_mux/input/teleop',Twist,queue_size=1) 
 		#----odom
@@ -33,6 +34,8 @@ class MovingController:
 		return (Point(*trans), quat_to_angle(Quaternion(*rot))) 
 
 	def move(self,speed=0,angular=0):
+	  	if self.debug == True:
+			return
 		self.twist.linear.x  = speed
 		self.twist.angular.z = angular
 		self.vel_pub.publish(self.twist)
@@ -41,6 +44,8 @@ class MovingController:
 		return np.sqrt((loc2.x - loc1.x)**2 + (loc2.y - loc1.y)**2)	
 
 	def moveDistance(self,distance,speed_x):
+		if self.debug == True:
+			return
 		init_loc,_      = self.getOdom()
 		print 'init loc: %.2f, %.2f, %.2f' % (init_loc.x,init_loc.y,init_loc.z)
 		curr_distance   = 0.0
@@ -54,6 +59,8 @@ class MovingController:
 		self.move(0,0)
 	
 	def rotateAngle(self,angle,speed_angle):
+		if self.debug == True:
+			return
 		angular_tolerance = radians(1) 
 		_,last_angle  = self.getOdom()
 		rotate_angle  = 0 #radian
