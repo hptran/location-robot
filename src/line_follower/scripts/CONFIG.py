@@ -5,7 +5,7 @@ class CONFIG:
 		RATE = 10
 
 	class MOVEMENT:
-		X_SPEED       = 0.2
+		X_SPEED       = 0.1
 		ROTATE_SPEED  = np.pi/8
 		DISTANCE_TO_TURN = 0.25
 		ROTATE_FACTOR = 200 # used for converting error to angular speed
@@ -23,6 +23,6 @@ class CONFIG:
 
 	class TURN:
 		LINE_WIDTH = 150 #threshold for turn detection using line width
-		DENSITY    = 0.15 #threshold for turn detection using color
+		DENSITY    = 0.05 #0.15 #threshold for turn detection using color
 		COLOR      = 'light_blue' 
 				

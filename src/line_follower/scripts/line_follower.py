@@ -8,8 +8,6 @@
 #to be able to see only the yellow line and then follow that line
 #It uses an approach called proportional and simply means 
 
-
-
 import rospy, cv2, cv_bridge
 from sensor_msgs.msg import Image
 from geometry_msgs.msg import Twist
@@ -75,7 +73,6 @@ class Follower:
 
 	def followPath(self,hsv,mask,cx,cy,speed_x=0.02,method='proportional'):
 		'''The proportional controller is implemented in the following four lines which is reposible of linear scaling of an error to drive the control output.'''
-		
 		h,w,v = hsv.shape
 		error = cx - w/2 #difference bettwen centroid and center of image
 		angular_z = -float(error) / CONFIG.MOVEMENT.ROTATE_FACTOR
@@ -118,8 +115,7 @@ class Follower:
 		cx,cy        = self.findLineCentroid(mask_filtered)
 		print 'centroid pos: %.2f,%.2f' % (cx,cy)
 		print('centroid color: '+ str(hsv[cy,cx,:]))
-		print 'line width: %.1f' % self.findLineWidth(mask_filtered)
-			
+		print 'line width: %.1f' % self.findLineWidth(mask_filtered)	
 		#find multiple centroid
 		#self.findMultipleCentroids(crop_image,mask_filtered)
 		draw_image   = crop_image.copy()
