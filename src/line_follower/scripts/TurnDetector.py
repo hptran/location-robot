@@ -10,11 +10,11 @@ class TurnDetector:
 	#	self.image = image
 	#	self.mask  = mask
 	
-	def detectTurn(self,img,mask,method,params):
+	def detectTurn(self,img,mask,method,params,debug):
 		if method == 'TurnWidth':
 			return self.detectTurnUsingPathWidth(mask,params[0])
 		elif method == 'TurnColor':
-			return self.detectTurnUsingColor(img,mask,params[0])
+			return self.detectTurnUsingColor(img,mask,params[0],debug)
 		elif method == 'TurnIntersection':
 			return self.detectTurnUsingPathIntersection(img,mask)
 		else:
@@ -32,19 +32,20 @@ class TurnDetector:
 		else:
 			return False
 
-	def detectTurnUsingColor(self,img,mask,threshold=0.1):
+	def detectTurnUsingColor(self,img,mask,threshold=0.1,debug=0):
 		hsv         = cv2.cvtColor(img,cv2.COLOR_BGR2HSV)
 		lower_bound = np.array(CONFIG.IMAGE.COLORS[CONFIG.TURN.COLOR][0])
 		upper_bound = np.array(CONFIG.IMAGE.COLORS[CONFIG.TURN.COLOR][1])
 		mask        = cv2.inRange(hsv,lower_bound,upper_bound)
 		density     = np.sum(mask>0)/float(np.prod(mask.shape))
 		print 'turn size: %d, img size: (%d,%d), density: %.2f' % (np.sum(mask>0),mask.shape[0],mask.shape[1],density) 
-		cv2.imshow('turn',mask)
+		#if debug < 2:
+		#	cv2.imshow('turn',mask)
 		if density > threshold:
 			return True
 		return False
 
-	def detectPaths(self,img,mask):
+	def detectPaths(self,img,mask,debug=0):
 		edges = cv2.Canny(mask,50,100)
 		lines = cv2.HoughLinesP(edges,1, 2*np.pi/180, 50,10,maxLineGap=100)
 		if lines is not None:
@@ -52,8 +53,9 @@ class TurnDetector:
 			for line in lines:
 				for x1,y1,x2,y2 in line:
 					cv2.line(img,(x1,y1),(x2,y2),(0,255,0),5)
-			cv2.imshow("edges",edges)
-			cv2.imshow("mask",img)
+			if debug < 2:
+				cv2.imshow("edges",edges)
+				cv2.imshow("mask",img)
 			return lines[0]
 		else:
 			print("No line******")

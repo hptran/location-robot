@@ -1,0 +1,5387 @@
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+DEBUG =0
+Path file name = test
+data/SJC11-2/paths/test/test.csv
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+['F' 'R' 'R' 'R' 'L' 'R' 'L' 'L' 'L' 'L' 'L' 'R' 'F']
+   Turn  DwellTime       X       Y
+0     F       0.01  18.774  10.949
+1     R       0.01  27.789  11.020
+2     R       0.10  27.789  23.978
+3     R       0.01  18.744  23.977
+4     L       0.01  18.744  17.983
+5     R       0.01  11.535  17.968
+6     L       0.01  11.535  10.949
+7     L       0.01   3.479  10.934
+8     L       0.01   3.487  23.978
+9     L       0.01  11.530  23.999
+10    L       0.01  11.535  17.968
+11    R       0.01  11.535  10.949
+12    F       0.01  18.774  10.949
+
+[13 rows x 4 columns]
+centroid pos: 218.07,49.89
+centroid color: [ 11 242 219]
+line width: 45.0
+DEBUG = 0
+turn size: 2147, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(218.06618801884676, 49.88691945254656)
+Current speed: : 0.01
+Robot battery percentage: 100.0
+==========
+centroid pos: 218.06,49.84
+centroid color: [ 11 249 217]
+line width: 44.0
+DEBUG = 0
+turn size: 2218, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(218.0635812177039, 49.842507301729945)
+Current speed: : 0.02
+Robot battery percentage: 100.0
+==========
+centroid pos: 218.09,49.89
+centroid color: [ 11 249 215]
+line width: 45.0
+DEBUG = 0
+turn size: 2053, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(218.08656649472977, 49.88943709351873)
+Current speed: : 0.03
+Robot battery percentage: 100.0
+==========
+centroid pos: 218.06,49.87
+centroid color: [ 11 244 216]
+line width: 45.0
+DEBUG = 0
+turn size: 2136, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(218.05629064812737, 49.87373850639157)
+Current speed: : 0.04
+Robot battery percentage: 100.0
+==========
+centroid pos: 218.08,49.84
+centroid color: [ 12 255 215]
+line width: 45.0
+DEBUG = 0
+turn size: 2145, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(218.0838753083651, 49.83561336622561)
+Current speed: : 0.05
+Robot battery percentage: 100.0
+==========
+centroid pos: 223.48,49.73
+centroid color: [ 11 240 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1883, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(223.48456164074824, 49.72729321613703)
+Current speed: : 0.06
+Robot battery percentage: 100.0
+==========
+centroid pos: 241.58,49.85
+centroid color: [ 11 251 215]
+line width: 44.0
+DEBUG = 0
+turn size: 1505, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(241.57983193277312, 49.84964796729503)
+Current speed: : 0.07
+Robot battery percentage: 100.0
+==========
+centroid pos: 259.54,49.95
+centroid color: [ 10 236 218]
+line width: 44.0
+DEBUG = 0
+turn size: 1611, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(259.54402730375426, 49.954493742889646)
+Current speed: : 0.08
+Robot battery percentage: 100.0
+==========
+centroid pos: 274.59,49.88
+centroid color: [ 11 241 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1842, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(274.58993624772313, 49.876593806921676)
+Current speed: : 0.09
+Robot battery percentage: 100.0
+==========
+centroid pos: 287.07,49.86
+centroid color: [ 11 248 216]
+line width: 44.0
+DEBUG = 0
+turn size: 2002, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(287.07405724670605, 49.86074511585643)
+Current speed: : 0.1
+Robot battery percentage: 100.0
+==========
+centroid pos: 298.05,49.73
+centroBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+id color: [ 11 247 215]
+line width: 44.0
+DEBUG = 0
+turn size: 2195, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(298.0546122074346, 49.728086278109224)
+Current speed: : 0.11
+Robot battery percentage: 100.0
+==========
+centroid pos: 304.78,49.78
+centroid color: [ 11 235 218]
+line width: 44.0
+DEBUG = 0
+turn size: 1250, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(304.7764144512611, 49.77596000908884)
+Current speed: : 0.12
+Robot battery percentage: 100.0
+==========
+centroid pos: 309.28,50.20
+centroid color: [ 12 250 215]
+line width: 43.0
+DEBUG = 0
+turn size: 1622, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.2825278810409, 50.19516728624535)
+Current speed: : 0.13
+Robot battery percentage: 100.0
+==========
+centroid pos: 311.49,49.97
+centroid color: [ 13 253 217]
+line width: 43.0
+DEBUG = 0
+turn size: 2077, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(311.4932168314555, 49.96665900206944)
+Current speed: : 0.14
+Robot battery percentage: 100.0
+==========
+centroid pos: 313.08,49.97
+centroid color: [ 12 254 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1738, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.0835256114444, 49.96677434240886)
+Current speed: : 0.15
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.68,49.99
+centroid color: [ 12 246 215]
+line width: 43.0
+DEBUG = 0
+turn size: 2249, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.67685185185184, 49.9875)
+Current speed: : 0.16
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.77,49.97
+centroid color: [ 10 235 214]
+line width: 43.0
+DEBUG = 0
+turn size: 1435, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.77066974595846, 49.97344110854503)
+Current speed: : 0.17
+Robot battery percentage: 100.0
+==========
+centroid pos: 316.32,50.19
+centroid color: [ 13 251 218]
+line width: 43.0
+DEBUG = 0
+turn size: 1186, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.3186660490968, 50.193608151922184)
+Current speed: : 0.18
+Robot battery percentage: 100.0
+==========
+centroid pos: 316.91,50.07
+centroid color: [ 12 251 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1327, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.91145108947615, 50.066759388038946)
+Current speed: : 0.19
+Robot battery percentage: 100.0
+==========
+centroid pos: 317.74,49.85
+centroid color: [ 11 242 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1397, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.7420096573925, 49.85467923660612)
+Current speed: : 0.2
+Robot battery percentage: 100.0
+==========
+centroid pos: 317.80,49.98
+centroid color: [ 12 255 216]
+line width: 43.0
+DEBUG = 0
+turn size: 1277, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.8007839520406, 49.97809545768965)
+Current speed: : 0.21
+Robot battery percentage: 100.0
+==========
+centroid pos: 318.93,49.88
+centroid color: [ 12 250 218]
+line width: 43.0
+DEBUG = 0
+turn size: 1912, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.9274659274659, 49.876645876645874)
+Current speed: : 0.22
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.25,50.14
+centroid color: [ 11 242 215]
+line width: 43.0
+DEBUG = 0
+turn size: 1416, Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.2501740543049, 50.13901137154792)
+Current speed: : 0.23
+Robot battery percentage: 100.0
+==========
+centroid pos: 322.23,50.16
+centroid color: [ 11 242 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1134, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.2297266253159, 50.16172754422237)
+Current speed: : 0.24
+Robot battery percentage: 100.0
+==========
+centroid pos: 323.64,49.91
+centroid color: [ 11 237 218]
+line width: 43.0
+DEBUG = 0
+turn size: 671, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.6351663585952, 49.90596118299445)
+Current speed: : 0.25
+Robot battery percentage: 100.0
+==========
+centroid pos: 323.78,50.21
+centroid color: [ 11 239 220]
+line width: 43.0
+DEBUG = 0
+turn size: 225, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.7811268258753, 50.21052631578947)
+Current speed: : 0.26
+Robot battery percentage: 100.0
+==========
+centroid pos: 324.63,49.91
+centroid color: [ 12 255 215]
+line width: 43.0
+DEBUG = 0
+turn size: 1222, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(324.6309997658628, 49.90704752985249)
+Current speed: : 0.27
+Robot battery percentage: 100.0
+==========
+centroid pos: 325.43,49.89
+centroid color: [ 11 250 216]
+line width: 43.0
+DEBUG = 0
+turn size: 1929, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.42589118198873, 49.88883677298311)
+Current speed: : 0.28
+Robot battery percentage: 100.0
+==========
+centroid pos: 325.40,49.96
+centroid color: [ 12 251 217]
+line width: 43.0
+DEBUG = 0
+turn size: 688, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.39920300046884, 49.960150023441166)
+Current speed: : 0.29
+Robot battery percentage: 100.0
+==========
+centroid pos: 325.99,49.96
+centroid color: [ 13 255 216]
+line width: 43.0
+DEBUG = 0
+turn size: 596, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.994623655914, 49.96236559139785)
+Current speed: : 0.3
+Robot battery percentage: 100.0
+==========
+centroid pos: 326.74,49.86
+centroid color: [ 11 241 216]
+line width: 43.0
+DEBUG = 0
+turn size: 494, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.73696461824954, 49.85800744878957)
+Current speed: : 0.31
+Robot battery percentage: 100.0
+==========
+centroid pos: 326.65,49.82
+centroid color: [ 12 255 217]
+line width: 43.0
+DEBUG = 0
+turn size: 983, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.6531510658017, 49.816496756255795)
+Current speed: : 0.32
+Robot battery percentage: 100.0
+==========
+centroid pos: 326.43,50.11
+centroid color: [ 11 249 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1366, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.4311610830656, 50.108077099586964)
+Current speed: : 0.33
+Robot battery percentage: 100.0
+==========
+centroid pos: 325.84,49.83
+centroid color: [ 12 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 689, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.8395343528875, 49.831545309290114)
+Current speed: : 0.34
+Robot battery percentage: 100.0
+==========
+centroid pos: 328.61,50.00
+centroid color: [ 12 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1019, img size: (99,640), density: 0.02
+************Next Command index: Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+0
+************Current Command: None
+***************False,False
+0
+(328.6066100527886, 49.99793435850356)
+Current speed: : 0.35
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.21,49.96
+centroid color: [ 12 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1397, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.21423682409306, 49.96417978553502)
+Current speed: : 0.36
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.79,50.03
+centroid color: [ 12 255 219]
+line width: 43.0
+DEBUG = 0
+turn size: 1104, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.7910034602076, 50.03367935409458)
+Current speed: : 0.37
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.38,50.04
+centroid color: [ 11 249 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1049, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.38433094522765, 50.04483475849318)
+Current speed: : 0.38
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.12,49.98
+centroid color: [ 13 254 218]
+line width: 43.0
+DEBUG = 0
+turn size: 1281, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.1176064441887, 49.982278481012656)
+Current speed: : 0.39
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.23,50.17
+centroid color: [ 11 241 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1787, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.2278336380256, 50.17390310786106)
+Current speed: : 0.4
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.99,50.29
+centroid color: [ 12 255 218]
+line width: 42.0
+DEBUG = 0
+turn size: 818, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.98515551366637, 50.29194156456173)
+Current speed: : 0.41
+Robot battery percentage: 100.0
+==========
+centroid pos: 329.30,49.33
+centroid color: [ 12 255 216]
+line width: 43.0
+DEBUG = 0
+turn size: 1286, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.2957811775614, 49.333796940194716)
+Current speed: : 0.42
+Robot battery percentage: 100.0
+==========
+centroid pos: 326.28,50.12
+centroid color: [ 10 249 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1191, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.27949886104784, 50.12232346241458)
+Current speed: : 0.43
+Robot battery percentage: 100.0
+==========
+centroid pos: 322.28,49.86
+centroid color: [ 13 255 218]
+line width: 44.0
+DEBUG = 0
+turn size: 986, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.28018223234625, 49.85558086560364)
+Current speed: : 0.44
+Robot battery percentage: 100.0
+==========
+centroid pos: 319.83,50.16
+centroid color: [ 11 247 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1135, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.827484047402, 50.15656335460346)
+Current speed: : 0.45
+Robot battery percentage: 100.0
+==========
+centroid pos: 317.41,49.91
+centroid color: [ 13 250 218]
+line width: 44.0
+DEBUG = 0
+turn size: 1046, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.41411390968915, 49.90696619015203)
+Current speed: : 0.46
+Robot battery percentage: 100.0
+==========
+centroid pos: 315.42,50.17
+centroid color: [ 11 248 216]
+line width: 44.0
+DEBUG = 0
+turn size: 2040, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,FalBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+se
+0
+(315.4224513172967, 50.16792668957618)
+Current speed: : 0.47
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.21,49.72
+centroid color: [ 12 255 215]
+line width: 44.0
+DEBUG = 0
+turn size: 820, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.2114858705561, 49.719234275296266)
+Current speed: : 0.48
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.63,49.90
+centroid color: [ 13 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.62525785010314, 49.90442356176943)
+Current speed: : 0.49
+Robot battery percentage: 100.0
+==========
+centroid pos: 315.88,50.00
+centroid color: [ 13 255 217]
+line width: 44.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.87897506291466, 49.995881949210705)
+Current speed: : 0.5
+Robot battery percentage: 100.0
+==========
+centroid pos: 315.58,49.85
+centroid color: [ 13 254 217]
+line width: 43.0
+DEBUG = 0
+turn size: 3, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.57682443460016, 49.85311261366286)
+Current speed: : 0.51
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.14,49.81
+centroid color: [ 12 255 215]
+line width: 43.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.14121435142596, 49.81370745170193)
+Current speed: : 0.52
+Robot battery percentage: 100.0
+==========
+centroid pos: 313.43,49.89
+centroid color: [ 13 243 221]
+line width: 43.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.4284067327646, 49.8909384367074)
+Current speed: : 0.53
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.02,50.31
+centroid color: [ 12 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.0167686381147, 50.30795377294358)
+Current speed: : 0.54
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.72,49.99
+centroid color: [ 13 246 215]
+line width: 44.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.71540050493456, 49.99357355978884)
+Current speed: : 0.55
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.45,49.79
+centroid color: [ 14 255 215]
+line width: 44.0
+DEBUG = 0
+turn size: 944, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.4463392451114, 49.78990450204638)
+Current speed: : 0.56
+Robot battery percentage: 100.0
+==========
+centroid pos: 313.30,50.00
+centroid color: [ 13 255 216]
+line width: 43.0
+DEBUG = 0
+turn size: 2545, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.30477721635276, 49.99816260909508)
+Current speed: : 0.57
+Robot battery percentage: 100.0
+==========
+centroid pos: 313.92,49.65
+centroid color: [ 12 255 215]
+line width: 44.0
+DEBUG = 0
+turn size: 837, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.9225016995241, 49.65352368003626)
+Current speed: : 0.58
+Robot battery percentage: 100.0
+==========
+centroid pos: 314.05,50.22
+centroid color: [ 14 254 218]
+line width: 43.0
+DEBUG = 0
+turn size: 2416, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.0547597042514, 50.21765249537893)
+Current speed: : 0.59
+Robot battery pBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ercentage: 100.0
+==========
+centroid pos: 315.42,50.07
+centroid color: [ 13 253 217]
+line width: 43.0
+DEBUG = 0
+turn size: 3714, img size: (99,640), density: 0.06
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.4176307265155, 50.06894956038871)
+Current speed: : 0.6
+Robot battery percentage: 100.0
+==========
+centroid pos: 316.51,49.65
+centroid color: [ 13 232 219]
+line width: 44.0
+DEBUG = 0
+turn size: 3423, img size: (99,640), density: 0.05
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.5062914664836, 49.65019446350949)
+Current speed: : 0.61
+Robot battery percentage: 100.0
+==========
+centroid pos: 317.91,50.08
+centroid color: [ 13 227 220]
+line width: 44.0
+DEBUG = 0
+turn size: 1003, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.9112426035503, 50.08488848429677)
+Current speed: : 0.62
+Robot battery percentage: 100.0
+==========
+centroid pos: 319.23,49.85
+centroid color: [ 14 244 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1277, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.2297823596793, 49.850400916380295)
+Current speed: : 0.63
+Robot battery percentage: 100.0
+==========
+centroid pos: 321.28,49.48
+centroid color: [ 13 237 216]
+line width: 43.0
+DEBUG = 0
+turn size: 1472, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.28212805158915, 49.4824965453708)
+Current speed: : 0.64
+Robot battery percentage: 100.0
+==========
+centroid pos: 323.61,50.36
+centroid color: [ 14 240 219]
+line width: 44.0
+DEBUG = 0
+turn size: 1904, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.6144495412844, 50.356192660550455)
+Current speed: : 0.65
+Robot battery percentage: 99.0
+==========
+centroid pos: 323.40,50.09
+centroid color: [ 14 239 217]
+line width: 43.0
+DEBUG = 0
+turn size: 2994, img size: (99,640), density: 0.05
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.4022513209281, 50.08798529749598)
+Current speed: : 0.66
+Robot battery percentage: 99.0
+==========
+centroid pos: 324.35,49.92
+centroid color: [ 13 233 217]
+line width: 43.0
+DEBUG = 0
+turn size: 6007, img size: (99,640), density: 0.09
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(324.3480459770115, 49.91770114942529)
+Current speed: : 0.67
+Robot battery percentage: 99.0
+==========
+centroid pos: 325.67,49.96
+centroid color: [ 15 250 218]
+line width: 44.0
+DEBUG = 0
+turn size: 2118, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.66560870550893, 49.95919292677397)
+Current speed: : 0.68
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.73,50.00
+centroid color: [ 14 243 218]
+line width: 44.0
+DEBUG = 0
+turn size: 499, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.7295006871278, 50.00274851122309)
+Current speed: : 0.69
+Robot battery percentage: 99.0
+==========
+centroid pos: 328.62,50.21
+centroid color: [ 13 251 218]
+line width: 43.0
+DEBUG = 0
+turn size: 1987, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(328.62284135390286, 50.20676951416072)
+Current speed: : 0.7
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.99,49.98
+centroid color: [ 13 254 218]
+line width: 44.0
+DEBUG = 0
+turn size: 2984, img size: (99,640), density: 0.05
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.98605395518973, 49.97828074988569)
+Current speed: : 0.71
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.93,49.80
+centroid colorBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+: [ 14 249 216]
+line width: 44.0
+DEBUG = 0
+turn size: 5558, img size: (99,640), density: 0.09
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.93394495412844, 49.8)
+Current speed: : 0.72
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.33,49.77
+centroid color: [ 13 255 218]
+line width: 43.0
+DEBUG = 0
+turn size: 2763, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.33256722592506, 49.77384509308205)
+Current speed: : 0.73
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.09,49.17
+centroid color: [ 13 251 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1244, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.08754285714286, 49.16594285714286)
+Current speed: : 0.74
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.08,48.86
+centroid color: [ 14 254 220]
+line width: 44.0
+DEBUG = 0
+turn size: 987, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.0776432975565, 48.85841516327929)
+Current speed: : 0.75
+Robot battery percentage: 99.0
+==========
+centroid pos: 328.67,48.98
+centroid color: [ 14 248 219]
+line width: 44.0
+DEBUG = 0
+turn size: 618, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(328.6650641025641, 48.980082417582416)
+Current speed: : 0.76
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.61,49.74
+centroid color: [ 13 255 217]
+line width: 44.0
+DEBUG = 0
+turn size: 689, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.613744613291, 49.73622136538898)
+Current speed: : 0.77
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.17,48.50
+centroid color: [ 13 255 217]
+line width: 43.0
+DEBUG = 0
+turn size: 1572, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.1735594795539, 48.504414498141266)
+Current speed: : 0.78
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.66,49.42
+centroid color: [ 14 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 556, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.6574095151377, 49.42044161165491)
+Current speed: : 0.79
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.84,49.51
+centroid color: [ 14 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 1193, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.84214138641045, 49.512697323266984)
+Current speed: : 0.8
+Robot battery percentage: 100.0
+==========
+centroid pos: 331.34,49.28
+centroid color: [ 14 250 215]
+line width: 44.0
+DEBUG = 0
+turn size: 2017, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.34302724982825, 49.2798259674834)
+Current speed: : 0.81
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.70,48.42
+centroid color: [ 13 253 217]
+line width: 42.0
+DEBUG = 0
+turn size: 2128, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.69760338345867, 48.41823308270677)
+Current speed: : 0.82
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.55,48.63
+centroid color: [ 12 255 217]
+line width: 42.0
+DEBUG = 0
+turn size: 1962, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.54921911973497, 48.63369616658779)
+Current speed: : 0.83
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.59,49.75
+centroid color: [ 13 254 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1669, img size: (99,640), dBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ensity: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.59003831417624, 49.74757719179626)
+Current speed: : 0.84
+Robot battery percentage: 100.0
+==========
+centroid pos: 329.88,49.09
+centroid color: [ 13 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 2135, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.8818346136466, 49.09127880704926)
+Current speed: : 0.85
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.05,49.64
+centroid color: [ 13 253 215]
+line width: 44.0
+DEBUG = 0
+turn size: 794, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.04922454484154, 49.64239154866262)
+Current speed: : 0.86
+Robot battery percentage: 100.0
+==========
+centroid pos: 331.79,50.09
+centroid color: [ 13 255 216]
+line width: 44.0
+DEBUG = 0
+turn size: 2054, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.78650137741045, 50.09113865932048)
+Current speed: : 0.87
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.43,49.50
+centroid color: [ 12 255 217]
+line width: 44.0
+DEBUG = 0
+turn size: 4024, img size: (99,640), density: 0.06
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.430258973194, 49.50454338936847)
+Current speed: : 0.88
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.95,49.52
+centroid color: [ 13 255 217]
+line width: 44.0
+DEBUG = 0
+turn size: 652, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.9535041959628, 49.51939215241551)
+Current speed: : 0.89
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.36,50.32
+centroid color: [ 13 253 217]
+line width: 44.0
+DEBUG = 0
+turn size: 1811, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.3611363636364, 50.32363636363636)
+Current speed: : 0.9
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.02,49.77
+centroid color: [ 13 253 218]
+line width: 44.0
+DEBUG = 0
+turn size: 3452, img size: (99,640), density: 0.05
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.01536697247707, 49.76903669724771)
+Current speed: : 0.91
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.78,49.85
+centroid color: [ 13 248 217]
+line width: 44.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.7841449603624, 49.85141562853907)
+Current speed: : 0.92
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.30,50.08
+centroid color: [ 13 255 215]
+line width: 45.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.297533632287, 50.08385650224215)
+Current speed: : 0.93
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.77,49.91
+centroid color: [ 13 253 218]
+line width: 44.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.76933514246946, 49.90615106286748)
+Current speed: : 0.94
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.62,49.45
+centroid color: [ 13 251 218]
+line width: 44.0
+DEBUG = 0
+turn size: 28, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.61564703206733, 49.446668182851944)
+Current speed: : 0.95
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.76,49.83
+centroid color: [ 12 250 217]
+line width: 44.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+************False,False
+0
+(332.76098776619847, 49.8305391934753)
+Current speed: : 0.96
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.04,49.88
+centroid color: [ 13 250 218]
+line width: 44.0
+DEBUG = 0
+turn size: 211, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.03708729081865, 49.88218000904568)
+Current speed: : 0.97
+Robot battery percentage: 99.0
+==========
+centroid pos: 329.99,50.33
+centroid color: [ 12 249 215]
+line width: 45.0
+DEBUG = 0
+turn size: 88, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.9883746926, 50.331991951710265)
+Current speed: : 0.98
+Robot battery percentage: 100.0
+==========
+centroid pos: 330.17,49.79
+centroid color: [ 12 253 215]
+line width: 44.0
+DEBUG = 0
+turn size: 87, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.1676065869614, 49.7886307241146)
+Current speed: : 0.99
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.02,49.79
+centroid color: [ 12 249 216]
+line width: 45.0
+DEBUG = 0
+turn size: 88, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.0206370569762, 49.791161956034095)
+Current speed: : 1.0
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.63,50.00
+centroid color: [ 11 239 217]
+line width: 44.0
+DEBUG = 0
+turn size: 61, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.63037573562696, 50.002942507922135)
+Current speed: : 1.01
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.75,50.09
+centroid color: [ 13 249 216]
+line width: 43.0
+DEBUG = 0
+turn size: 51, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.75471698113205, 50.085826046939715)
+Current speed: : 1.02
+Robot battery percentage: 100.0
+==========
+centroid pos: 332.98,49.99
+centroid color: [ 12 242 216]
+line width: 44.0
+DEBUG = 0
+turn size: 219, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.9802497162316, 49.98978433598184)
+Current speed: : 1.03
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.75,50.09
+centroid color: [ 13 248 217]
+line width: 44.0
+DEBUG = 0
+turn size: 303, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.75039458850057, 50.089064261555805)
+Current speed: : 1.04
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.32,50.70
+centroid color: [ 12 223 215]
+line width: 44.0
+DEBUG = 0
+turn size: 1122, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.32479784366575, 50.70193171608266)
+Current speed: : 1.05
+Robot battery percentage: 100.0
+==========
+centroid pos: 333.41,49.93
+centroid color: [ 12 210 220]
+line width: 43.0
+DEBUG = 0
+turn size: 2778, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.41239954075775, 49.93019517795637)
+Current speed: : 1.06
+Robot battery percentage: 100.0
+==========
+centroid pos: 333.85,50.78
+centroid color: [ 15 193 222]
+line width: 41.0
+DEBUG = 0
+turn size: 1902, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.8506524891252, 50.78105364910585)
+Current speed: : 1.07
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.55,51.15
+centroid color: [ 14 173 222]
+line width: 40.0
+DEBUG = 0
+turn size: 6594, img size: (99,640), density: 0.10
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.5491660443117, 51.15185461787404)
+Current speBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ed: : 1.08
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.41,48.93
+centroid color: [ 13 142 225]
+line width: 41.0
+DEBUG = 0
+turn size: 4695, img size: (99,640), density: 0.07
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.41138014527843, 48.933898305084746)
+Current speed: : 1.09
+Robot battery percentage: 100.0
+==========
+centroid pos: 318.64,50.63
+centroid color: [ 12 192 221]
+line width: 43.0
+DEBUG = 0
+turn size: 1008, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.6390712945591, 50.62711069418386)
+Current speed: : 1.1
+Robot battery percentage: 100.0
+==========
+centroid pos: 315.11,49.87
+centroid color: [ 13 181 222]
+line width: 44.0
+DEBUG = 0
+turn size: 2092, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.10779816513764, 49.871330275229354)
+Current speed: : 1.11
+Robot battery percentage: 100.0
+==========
+centroid pos: 313.86,50.08
+centroid color: [ 13 162 224]
+line width: 44.0
+DEBUG = 0
+turn size: 2750, img size: (99,640), density: 0.04
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.8647848850444, 50.08035511040291)
+Current speed: : 1.12
+Robot battery percentage: 99.0
+==========
+centroid pos: 311.37,49.98
+centroid color: [ 14 216 218]
+line width: 44.0
+DEBUG = 0
+turn size: 700, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(311.3708352350525, 49.97740757644911)
+Current speed: : 1.13
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.03,50.21
+centroid color: [ 14 176 222]
+line width: 44.0
+DEBUG = 0
+turn size: 358, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.0331140848265, 50.20775686096621)
+Current speed: : 1.14
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.36,50.05
+centroid color: [ 14 172 223]
+line width: 43.0
+DEBUG = 0
+turn size: 425, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.35607282784053, 50.05070292694169)
+Current speed: : 1.15
+Robot battery percentage: 99.0
+==========
+centroid pos: 307.50,50.17
+centroid color: [ 14 207 220]
+line width: 43.0
+DEBUG = 0
+turn size: 114, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(307.50495734378603, 50.16854968872492)
+Current speed: : 1.16
+Robot battery percentage: 100.0
+==========
+centroid pos: 305.36,49.85
+centroid color: [ 14 161 225]
+line width: 43.0
+DEBUG = 0
+turn size: 278, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(305.3566304096274, 49.84748900717427)
+Current speed: : 1.17
+Robot battery percentage: 99.0
+==========
+centroid pos: 303.29,49.98
+centroid color: [ 14 180 221]
+line width: 43.0
+DEBUG = 0
+turn size: 244, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(303.2852193995381, 49.982909930715934)
+Current speed: : 1.18
+Robot battery percentage: 99.0
+==========
+centroid pos: 303.24,50.41
+centroid color: [ 14 199 223]
+line width: 44.0
+DEBUG = 0
+turn size: 88, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(303.23893199452306, 50.4146508443633)
+Current speed: : 1.19
+Robot battery percentage: 99.0
+==========
+centroid pos: 303.79,49.76
+centroid color: [ 15 173 223]
+line width: 44.0
+DEBUG = 0
+turn size: 136, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(303.7915717539863, 49.75808656036447)
+Current speed: : 1.2
+Robot battery percentage: 99.0
+==========
+centroid pos: 305.36,50Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+.03
+centroid color: [ 13 217 217]
+line width: 44.0
+DEBUG = 0
+turn size: 526, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(305.3557605760576, 50.029027902790276)
+Current speed: : 1.21
+Robot battery percentage: 99.0
+==========
+centroid pos: 306.84,50.10
+centroid color: [ 14 169 225]
+line width: 44.0
+DEBUG = 0
+turn size: 591, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(306.8439635535307, 50.10455580865604)
+Current speed: : 1.22
+Robot battery percentage: 99.0
+==========
+centroid pos: 307.81,49.68
+centroid color: [ 14 184 224]
+line width: 37.0
+DEBUG = 0
+turn size: 678, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(307.8106445573683, 49.67718641347954)
+Current speed: : 1.23
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.88,50.50
+centroid color: [ 14 215 218]
+line width: 44.0
+DEBUG = 0
+turn size: 735, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.8783783783784, 50.49793861658269)
+Current speed: : 1.24
+Robot battery percentage: 99.0
+==========
+centroid pos: 312.52,49.91
+centroid color: [ 15 172 223]
+line width: 43.0
+DEBUG = 0
+turn size: 588, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(312.5186721991701, 49.91401567542646)
+Current speed: : 1.25
+Robot battery percentage: 99.0
+==========
+centroid pos: 313.58,51.33
+centroid color: [ 13 194 220]
+line width: 42.0
+DEBUG = 0
+turn size: 21, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.579300431241, 51.326066123622425)
+Current speed: : 1.26
+Robot battery percentage: 99.0
+==========
+centroid pos: 316.10,50.05
+centroid color: [ 14 210 219]
+line width: 43.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.0994679620634, 50.051815868609765)
+Current speed: : 1.27
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.46,50.40
+centroid color: [ 14 161 223]
+line width: 43.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.46492243574903, 50.40194489465154)
+Current speed: : 1.28
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.27,52.44
+centroid color: [ 15 221 217]
+line width: 42.0
+DEBUG = 0
+turn size: 38, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.26652350274395, 52.43569553805774)
+Current speed: : 1.29
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.59,50.06
+centroid color: [ 14 174 221]
+line width: 44.0
+DEBUG = 0
+turn size: 35, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.59396433470505, 50.060356652949245)
+Current speed: : 1.3
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.37,51.59
+centroid color: [ 15 185 222]
+line width: 42.0
+DEBUG = 0
+turn size: 27, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.36904479734534, 51.58995022517184)
+Current speed: : 1.31
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.71,50.44
+centroid color: [ 14 191 219]
+line width: 43.0
+DEBUG = 0
+turn size: 35, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.70707778556414, 50.44382153702406)
+Current speed: : 1.32
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.16,49.82
+centroid color: [ 14 168 224]
+line width: 43.0
+DEBUG = 0
+turn size: 102, img size: (9Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+9,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.1577374108991, 49.8155897907565)
+Current speed: : 1.33
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.27,52.38
+centroid color: [ 14 179 222]
+line width: 41.0
+DEBUG = 0
+turn size: 32, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.2705711519845, 52.37923523717328)
+Current speed: : 1.34
+Robot battery percentage: 99.0
+==========
+centroid pos: 316.91,51.44
+centroid color: [ 14 202 220]
+line width: 42.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.907699665232, 51.437828790052606)
+Current speed: : 1.35
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.85,49.88
+centroid color: [ 15 155 224]
+line width: 43.0
+DEBUG = 0
+turn size: 64, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.84692685206824, 49.88291656929189)
+Current speed: : 1.36
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.70,50.28
+centroid color: [ 15 183 221]
+line width: 43.0
+DEBUG = 0
+turn size: 104, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.69820027688047, 50.28103368712506)
+Current speed: : 1.37
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.03,49.89
+centroid color: [ 14 177 221]
+line width: 44.0
+DEBUG = 0
+turn size: 135, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.03343949044586, 49.894904458598724)
+Current speed: : 1.38
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.38,54.90
+centroid color: [ 14 186 222]
+line width: 38.0
+DEBUG = 0
+turn size: 41, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.3812893081761, 54.89858490566038)
+Current speed: : 1.39
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.86,50.73
+centroid color: [ 14 249 216]
+line width: 42.0
+DEBUG = 0
+turn size: 47, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.8568376068376, 50.72530864197531)
+Current speed: : 1.4
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.44,50.00
+centroid color: [ 15 164 223]
+line width: 43.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.4355179704017, 49.997650927883484)
+Current speed: : 1.41
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.74,49.74
+centroid color: [ 15 194 219]
+line width: 43.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.73711219967345, 49.74224399346863)
+Current speed: : 1.42
+Robot battery percentage: 99.0
+==========
+centroid pos: 323.34,50.62
+centroid color: [ 14 191 222]
+line width: 43.0
+DEBUG = 0
+turn size: 42, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.3392981640716, 50.62258889147107)
+Current speed: : 1.43
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.94,50.16
+centroid color: [ 16 124 228]
+line width: 39.0
+DEBUG = 0
+turn size: 21, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.9387080366226, 50.16022380467955)
+Current speed: : 1.44
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.68,52.24
+centroid color: [ 14 210 219]
+line width: 41.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+******Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+*********False,False
+0
+(320.67549350024075, 52.244583533943185)
+Current speed: : 1.45
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.09,50.59
+centroid color: [ 15 195 220]
+line width: 42.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.09049881235154, 50.59263657957245)
+Current speed: : 1.46
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.61,50.45
+centroid color: [ 15 175 223]
+line width: 43.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.61295565358716, 50.45159043417692)
+Current speed: : 1.47
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.90,52.11
+centroid color: [ 14 205 221]
+line width: 42.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.9013251301467, 52.11358258400379)
+Current speed: : 1.48
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.41,49.87
+centroid color: [ 14 147 225]
+line width: 43.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.4140350877193, 49.86736842105263)
+Current speed: : 1.49
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.45,60.01
+centroid color: [ 15 187 222]
+line width: 33.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.4470229007634, 60.00946564885496)
+Current speed: : 1.5
+Robot battery percentage: 100.0
+==========
+centroid pos: 322.13,50.46
+centroid color: [ 14 207 219]
+line width: 42.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.12897152271125, 50.45516592139327)
+Current speed: : 1.51
+Robot battery percentage: 100.0
+==========
+centroid pos: 322.58,52.37
+centroid color: [ 16 156 223]
+line width: 38.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.582318687136, 52.37453679195342)
+Current speed: : 1.52
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.55,56.94
+centroid color: [ 14 238 219]
+line width: 38.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.55390728476823, 56.94384105960265)
+Current speed: : 1.53
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.53,46.21
+centroid color: [ 14 199 223]
+line width: 37.0
+DEBUG = 0
+turn size: 57, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.53435114503816, 46.206652126499456)
+Current speed: : 1.54
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.88,49.56
+centroid color: [ 19 106 229]
+line width: 33.0
+DEBUG = 0
+turn size: 24, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.88447432762837, 49.55562347188264)
+Current speed: : 1.55
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.41,60.49
+centroid color: [ 14 240 219]
+line width: 33.0
+DEBUG = 0
+turn size: 80, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.41300421432874, 60.48524984948826)
+Current speed: : 1.56
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.06,48.93
+centroid color: [ 16 194 221]
+line width: 42.0
+DEBUG = 0
+turn size: 99, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.0619469026549, 48.9265725902894)
+Current speed: : 1.57
+Robot battery Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+percentage: 99.0
+==========
+centroid pos: 318.67,54.40
+centroid color: [ 15 174 223]
+line width: 35.0
+DEBUG = 0
+turn size: 30, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.6708679461472, 54.397307361787455)
+Current speed: : 1.58
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.20,53.99
+centroid color: [ 13 255 217]
+line width: 39.0
+DEBUG = 0
+turn size: 87, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.2048497095226, 53.994948219247284)
+Current speed: : 1.59
+Robot battery percentage: 99.0
+==========
+centroid pos: 319.54,47.65
+centroid color: [ 15 190 222]
+line width: 40.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(319.54483967935874, 47.64654308617234)
+Current speed: : 1.6
+Robot battery percentage: 99.0
+==========
+centroid pos: 317.53,50.58
+centroid color: [ 13 228 219]
+line width: 44.0
+DEBUG = 0
+turn size: 99, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.52815934065933, 50.584020146520146)
+Current speed: : 1.61
+Robot battery percentage: 99.0
+==========
+centroid pos: 317.14,49.57
+centroid color: [ 12 255 215]
+line width: 44.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.13955056179776, 49.57393258426966)
+Current speed: : 1.62
+Robot battery percentage: 99.0
+==========
+centroid pos: 317.26,49.91
+centroid color: [ 15 193 223]
+line width: 44.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.25535271579895, 49.91052512959207)
+Current speed: : 1.63
+Robot battery percentage: 99.0
+==========
+centroid pos: 316.84,50.15
+centroid color: [ 12 255 216]
+line width: 45.0
+DEBUG = 0
+turn size: 3, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.8362792752983, 50.14670790985418)
+Current speed: : 1.64
+Robot battery percentage: 99.0
+==========
+centroid pos: 316.94,50.22
+centroid color: [ 13 172 222]
+line width: 44.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.93587994542975, 50.215779899954526)
+Current speed: : 1.65
+Robot battery percentage: 99.0
+==========
+centroid pos: 316.17,50.01
+centroid color: [ 14 240 217]
+line width: 42.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(316.1722315637761, 50.00768676435263)
+Current speed: : 1.66
+Robot battery percentage: 99.0
+==========
+centroid pos: 312.12,49.64
+centroid color: [ 14 232 220]
+line width: 42.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(312.1188878235858, 49.6402205177373)
+Current speed: : 1.67
+Robot battery percentage: 99.0
+==========
+centroid pos: 311.87,49.83
+centroid color: [ 14 219 220]
+line width: 44.0
+DEBUG = 0
+turn size: 3, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(311.8688823127703, 49.830184384247666)
+Current speed: : 1.68
+Robot battery percentage: 99.0
+==========
+centroid pos: 312.40,50.35
+centroid color: [ 14 230 220]
+line width: 44.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(312.4036446469248, 50.35375854214123)
+Current speed: : 1.69
+Robot battery percentage: 99.0
+==========
+centroid pos: 315.00,49.40
+centroid color: [ 13 254 218]
+line width: 4Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+4.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.9993156934307, 49.39575729927007)
+Current speed: : 1.7
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.41,52.38
+centroid color: [ 16 133 225]
+line width: 33.0
+DEBUG = 0
+turn size: 30, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.4121682075753, 52.379958246346554)
+Current speed: : 1.71
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.56,61.26
+centroid color: [ 14 240 219]
+line width: 33.0
+DEBUG = 0
+turn size: 102, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.561153262519, 61.26009104704097)
+Current speed: : 1.72
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.91,47.64
+centroid color: [ 14 200 222]
+line width: 25.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.9082677165354, 47.64291338582677)
+Current speed: : 1.73
+Robot battery percentage: 99.0
+==========
+centroid pos: 323.47,65.57
+centroid color: [ 19 127 229]
+line width: 17.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.47153024911034, 65.57058125741399)
+Current speed: : 1.74
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.53,63.83
+centroid color: [ 14 248 218]
+line width: 28.0
+DEBUG = 0
+turn size: 16, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.5301966292135, 63.830407303370784)
+Current speed: : 1.75
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.18,47.36
+centroid color: [ 20 112 227]
+line width: 17.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.1770715096481, 47.35584562996595)
+Current speed: : 1.76
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.16,69.51
+centroid color: [ 14 207 220]
+line width: 22.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.1625570776256, 69.51050228310503)
+Current speed: : 1.77
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.77,57.43
+centroid color: [ 15 221 220]
+line width: 28.0
+DEBUG = 0
+turn size: 23, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.7719175689836, 57.42647572476423)
+Current speed: : 1.78
+Robot battery percentage: 99.0
+==========
+centroid pos: 334.82,53.16
+centroid color: [ 19  92 231]
+line width: 10.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(334.81843838193794, 53.15616180620884)
+Current speed: : 1.79
+Robot battery percentage: 99.0
+==========
+centroid pos: 335.93,67.44
+centroid color: [ 14 218 221]
+line width: 25.0
+DEBUG = 0
+turn size: 16, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(335.9318982387476, 67.4426614481409)
+Current speed: : 1.8
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.60,48.85
+centroid color: [ 17 149 224]
+line width: 12.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.599837000815, 48.84515077424613)
+Current speed: : 1.81
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.81,70.25
+centroid color: [ 14 196 221]
+line width: 21.0
+DEBUG = 0
+turn size: 3, img size: (99,640), density: 0.00
+************Next Command index: 0
+***********Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+*Current Command: None
+***************False,False
+0
+(332.8071942446043, 70.2484412470024)
+Current speed: : 1.82
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.24,51.76
+centroid color: [ 17 153 225]
+line width: 10.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.2421441774492, 51.7634011090573)
+Current speed: : 1.83
+Robot battery percentage: 99.0
+==========
+centroid pos: 333.83,75.95
+centroid color: [ 15 192 222]
+line width: 14.0
+DEBUG = 0
+turn size: 34, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(333.83240223463685, 75.94832402234637)
+Current speed: : 1.84
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.79,66.51
+centroid color: [ 15 191 223]
+line width: 16.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.79107253564786, 66.5058896466212)
+Current speed: : 1.85
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.83,45.72
+centroid color: [ 17 133 229]
+line width: 6.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.82574568288857, 45.71742543171115)
+Current speed: : 1.86
+Robot battery percentage: 99.0
+==========
+centroid pos: 334.30,69.32
+centroid color: [ 16 173 223]
+line width: 15.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(334.2979407979408, 69.31853281853282)
+Current speed: : 1.87
+Robot battery percentage: 99.0
+==========
+centroid pos: 331.92,56.42
+centroid color: [ 15 217 220]
+line width: 21.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(331.91768579492003, 56.42144873000941)
+Current speed: : 1.88
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.29,55.39
+centroid color: [ 20 110 229]
+line width: 9.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.2866310160428, 55.38609625668449)
+Current speed: : 1.89
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.27,70.25
+centroid color: [ 15 197 219]
+line width: 19.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.26991614255763, 70.25366876310272)
+Current speed: : 1.9
+Robot battery percentage: 99.0
+==========
+centroid pos: 324.59,52.67
+centroid color: [ 16 223 218]
+line width: 19.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(324.59064634787177, 52.66631634261692)
+Current speed: : 1.91
+Robot battery percentage: 99.0
+==========
+centroid pos: 325.79,63.83
+centroid color: [ 19 108 228]
+line width: 9.0
+DEBUG = 0
+turn size: 26, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.78727841501563, 63.8310740354536)
+Current speed: : 1.92
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.63,59.70
+centroid color: [ 14 220 220]
+line width: 22.0
+DEBUG = 0
+turn size: 63, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.63057324840764, 59.701091901728844)
+Current speed: : 1.93
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.23,37.67
+centroid color: [ 17 165 226]
+line width: 12.0
+DEBUG = 0
+turn size: 14, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.2317562149158, 37.67281475541299)
+Current speed: :Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ 1.94
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.96,72.93
+centroid color: [ 16 182 223]
+line width: 16.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.95947630922694, 72.93204488778055)
+Current speed: : 1.95
+Robot battery percentage: 99.0
+==========
+centroid pos: 323.45,52.61
+centroid color: [ 15 229 219]
+line width: 16.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.44937088076693, 52.60994607549431)
+Current speed: : 1.96
+Robot battery percentage: 99.0
+==========
+centroid pos: 328.37,50.53
+centroid color: [ 20  84 230]
+line width: 8.0
+DEBUG = 0
+turn size: 19, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(328.36507936507934, 50.53174603174603)
+Current speed: : 1.97
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.33,67.76
+centroid color: [ 18 156 224]
+line width: 13.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.33358490566036, 67.76075471698113)
+Current speed: : 1.98
+Robot battery percentage: 99.0
+==========
+centroid pos: 324.55,59.65
+centroid color: [ 16 200 222]
+line width: 7.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(324.551920341394, 59.65149359886202)
+Current speed: : 1.99
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.47,63.10
+centroid color: [ 19 127 229]
+line width: 4.0
+DEBUG = 0
+turn size: 14, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+Current speed: : 1.99
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.11,62.33
+centroid color: [ 16 225 220]
+line width: 14.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.1129378127234, 62.325232308791996)
+Current speed: : 2.0
+Robot battery percentage: 99.0
+==========
+centroid pos: 329.46,53.89
+centroid color: [ 18  98 229]
+line width: 5.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+Current speed: : 2.0
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.26,74.75
+centroid color: [ 15 204 223]
+line width: 13.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.26366322008863, 74.7466765140325)
+Current speed: : 2.01
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.32,50.17
+centroid color: [ 17 178 222]
+line width: 8.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.3220747889023, 50.173703256936065)
+Current speed: : 2.02
+Robot battery percentage: 99.0
+==========
+centroid pos: 329.61,62.64
+centroid color: [ 19 122 229]
+line width: 8.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.6140350877193, 62.636591478696744)
+Current speed: : 2.03
+Robot battery percentage: 99.0
+==========
+centroid pos: 325.39,68.01
+centroid color: [ 17 177 221]
+line width: 6.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.3915171288744, 68.00815660685154)
+Current speed: : 2.04
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.92,49.87
+centroid color: [ 19 136 229]
+line width: 6.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.92175273865416, 49.870109546165885)
+Current speed: : 2.05
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.69,57.53
+centroid color: [ 19 124 229]
+line width: 7.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.6909871244635, 57.532188841201716)
+Current speed: : 2.06
+Robot battery percentage: 99.0
+==========
+centroid pos: 325.20,48.15
+centroid color: [ 16 181 224]
+line width: 6.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.20236336779914, 48.14918759231905)
+Current speed: : 2.07
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.94,52.23
+centroid color: [ 19  90 230]
+line width: 7.0
+DEBUG = 0
+turn size: 24, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(320.94412607449857, 52.230659025787965)
+Current speed: : 2.08
+Robot battery percentage: 99.0
+==========
+centroid pos: 318.83,63.43
+centroid color: [ 16 214 222]
+line width: 11.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(318.8255813953488, 63.42754919499106)
+Current speed: : 2.09
+Robot battery percentage: 99.0
+==========
+centroid pos: 312.53,50.61
+centroid color: [ 18 117 227]
+line width: 7.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(312.52542372881356, 50.61158192090395)
+Current speed: : 2.1
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.18,48.63
+centroid color: [ 18 102 229]
+line width: 8.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.1816009557945, 48.628434886499406)
+Current speed: : 2.11
+Robot battery percentage: 99.0
+==========
+centroid pos: 310.82,55.87
+centroid color: [ 16 208 221]
+line width: 9.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(310.8204592901879, 55.8705636743215)
+Current speed: : 2.12
+Robot battery percentage: 99.0
+==========
+centroid pos: 307.65,47.30
+centroid color: [ 17 106 230]
+line width: 8.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(307.6503972758229, 47.30079455164586)
+Current speed: : 2.13
+Robot battery percentage: 99.0
+==========
+centroid pos: 310.45,73.36
+centroid color: [ 16 183 224]
+line width: 10.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(310.4549808429119, 73.36111111111111)
+Current speed: : 2.14
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.62,61.27
+centroid color: [ 16 178 222]
+line width: 4.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+Current speed: : 2.14
+Robot battery percentage: 99.0
+==========
+centroid pos: 304.26,49.07
+centroid color: [ 18 140 227]
+line width: 4.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+Current speed: : 2.14
+Robot battery percentage: 99.0
+==========
+centroid pos: 309.80,45.01
+centroid color: [ 17 155 225]
+line width: 9.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(309.79655543595265, 45.005382131324005)
+Current speed: : 2.15
+Robot battery percentage: 99.0
+==========
+cenBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+troid pos: 314.79,59.44
+centroid color: [ 17 117 227]
+line width: 7.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(314.79266572637516, 59.43864598025388)
+Current speed: : 2.16
+Robot battery percentage: 99.0
+==========
+centroid pos: 313.19,50.33
+centroid color: [ 18 100 230]
+line width: 8.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(313.1911057692308, 50.33052884615385)
+Current speed: : 2.17
+Robot battery percentage: 99.0
+==========
+centroid pos: 317.50,59.11
+centroid color: [ 17 183 224]
+line width: 7.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(317.5020920502092, 59.114365411436545)
+Current speed: : 2.18
+Robot battery percentage: 99.0
+==========
+centroid pos: 315.28,50.33
+centroid color: [ 18 134 228]
+line width: 7.0
+DEBUG = 0
+turn size: 0, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.2769028871391, 50.3254593175853)
+Current speed: : 2.19
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.10,65.78
+centroid color: [ 19 142 228]
+line width: 8.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.1013767209011, 65.78347934918648)
+Current speed: : 2.2
+Robot battery percentage: 99.0
+==========
+centroid pos: 324.72,56.74
+centroid color: [ 18 136 228]
+line width: 7.0
+DEBUG = 0
+turn size: 30, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(324.71733333333333, 56.74133333333333)
+Current speed: : 2.21
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.88,53.61
+centroid color: [ 18  99 229]
+line width: 8.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.88299155609167, 53.607961399276235)
+Current speed: : 2.22
+Robot battery percentage: 99.0
+==========
+centroid pos: 322.46,55.63
+centroid color: [ 18 138 228]
+line width: 6.0
+DEBUG = 0
+turn size: 89, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(322.4637037037037, 55.62518518518519)
+Current speed: : 2.23
+Robot battery percentage: 99.0
+==========
+centroid pos: 325.95,52.33
+centroid color: [ 19 121 227]
+line width: 8.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(325.94655581947745, 52.327790973871736)
+Current speed: : 2.24
+Robot battery percentage: 99.0
+==========
+centroid pos: 328.43,54.42
+centroid color: [ 17 119 229]
+line width: 8.0
+DEBUG = 0
+turn size: 133, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(328.4258426966292, 54.42471910112359)
+Current speed: : 2.25
+Robot battery percentage: 99.0
+==========
+centroid pos: 332.59,59.54
+centroid color: [ 17 150 225]
+line width: 7.0
+DEBUG = 0
+turn size: 46, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(332.59322033898303, 59.543785310734464)
+Current speed: : 2.26
+Robot battery percentage: 99.0
+==========
+centroid pos: 330.37,56.66
+centroid color: [ 18 145 227]
+line width: 9.0
+DEBUG = 0
+turn size: 146, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(330.3743257820928, 56.655879180151025)
+Current speed: : 2.27
+Robot battery percentage: 99.0
+==========
+centroid pos: 326.77,53.67
+centroid color: [ 17 109 227]
+line width: 9.0
+DEBUG = 0
+turn size: 55, img size: (99,Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(326.767094017094, 53.67094017094017)
+Current speed: : 2.28
+Robot battery percentage: 99.0
+==========
+centroid pos: 328.53,45.86
+centroid color: [ 17 129 227]
+line width: 9.0
+DEBUG = 0
+turn size: 183, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(328.53007135575945, 45.862385321100916)
+Current speed: : 2.29
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.97,49.75
+centroid color: [ 17 145 224]
+line width: 13.0
+DEBUG = 0
+turn size: 403, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.9666149068323, 49.745341614906835)
+Current speed: : 2.3
+Robot battery percentage: 99.0
+==========
+centroid pos: 329.04,44.54
+centroid color: [ 15 129 227]
+line width: 14.0
+DEBUG = 0
+turn size: 1146, img size: (99,640), density: 0.02
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.0398322851153, 44.53948287910552)
+Current speed: : 2.31
+Robot battery percentage: 99.0
+==========
+centroid pos: 327.08,53.14
+centroid color: [ 18 142 225]
+line width: 10.0
+DEBUG = 0
+turn size: 163, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(327.08248378127894, 53.13809082483781)
+Current speed: : 2.32
+Robot battery percentage: 99.0
+==========
+centroid pos: 329.40,50.58
+centroid color: [ 17 131 228]
+line width: 9.0
+DEBUG = 0
+turn size: 356, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(329.40227507755947, 50.58428128231644)
+Current speed: : 2.33
+Robot battery percentage: 99.0
+==========
+centroid pos: 323.83,54.17
+centroid color: [ 17 150 225]
+line width: 9.0
+DEBUG = 0
+turn size: 224, img size: (99,640), density: 0.00
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(323.8329853862213, 54.167014613778704)
+Current speed: : 2.34
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.28,49.43
+centroid color: [ 17 145 224]
+line width: 12.0
+DEBUG = 0
+turn size: 479, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.280759702725, 49.433526011560694)
+Current speed: : 2.35
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.15,51.85
+centroid color: [ 16 138 224]
+line width: 13.0
+DEBUG = 0
+turn size: 324, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.15296803652967, 51.85464231354642)
+Current speed: : 2.36
+Robot battery percentage: 99.0
+==========
+centroid pos: 321.29,48.72
+centroid color: [ 16 135 224]
+line width: 18.0
+DEBUG = 0
+turn size: 541, img size: (99,640), density: 0.01
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(321.2937293729373, 48.717271727172715)
+Current speed: : 2.37
+Robot battery percentage: 99.0
+==========
+centroid pos: 315.89,67.45
+centroid color: [ 16 149 226]
+line width: 9.0
+DEBUG = 0
+turn size: 1824, img size: (99,640), density: 0.03
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+(315.88592750533047, 67.45202558635394)
+Current speed: : 2.38
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 92  38 238]
+line width: 0.0
+DEBUG = 0
+turn size: 12263, img size: (99,640), density: 0.19
+************Next Command index: 0
+************Current Command: None
+***************False,False
+0
+Current speed: : 2.38
+Robot battery percentage: 99.0
+==========
+centroid pos: 44.16,42.10
+centroid color: [ 14 112 230]
+line width: 37.0
+DEBUG = 0
+turn size: 24719, img size: (99,640), density: 0.39
+************Next Command index: 0
+************Current Command: None
+***************True,False
+0
+initBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ loc: 20.75, 31.90, 0.00
+moving distance: 0.26
+Current speed: : 0
+Robot battery percentage: 99.0
+centroid pos: 320.00,49.00
+centroid color: [ 43  12 198]
+line width: 0.0
+DEBUG = 0
+************Next Command index: 0
+************Current Command: None
+***************True,True
+0
+(0, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 99.0
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-13', '20.9438', '32.0753', '0.7444', '-0.0384', '0.0220', 18.774000000000001, 10.949000000000002)
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-14', '20.9438', '32.0753', '0.7451', '0.0043', '0.0000', 18.774000000000001, 10.949000000000002)
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 51   8 217]
+line width: 0.0
+DEBUG = 0
+turn size: 2, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.11768794059753418, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 41  16 225]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.13481402397155762, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 36  18 225]
+line width: 0.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.19849181175231934, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 223]
+line width: 0.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.26629185676574707, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  15 221]
+line width: 0.0
+DEBUG = 0
+turn size: 13, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.33496880531311035, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  10 221]
+line width: 0.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.3985259532928467, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 99.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  14 222]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.46683788299560547, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 223]
+line width: 0.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.5348718166351318, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 36  18 225]
+line width: 0.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.5983788967132568, 0.59999999999999998)
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 36  18 226]
+line width: 0.0
+DEBUG = 0
+turn size: 27, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+(0.6671969890594482, 0.59999999999999998)
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 224]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  15 223]
+line width: 0.0
+DEBUG = 0
+turn size: 13, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 219]
+line width: 0.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35   7 235]
+line width: 0.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  12 229]
+line width: 0.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  12 225]
+line width: 0.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-15', '20.9430', '32.0746', '0.7622', '-0.0043', '0.0621', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 35  15 224]
+line width: 0.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  14 235]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 37  10 236]
+line width: 0.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  15 227]
+line width: 0.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 37  11 213]
+line width: 0.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 223]
+line width: 0.0
+DEBUG = 0
+turn size: 14, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+**************Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+*False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 56  10 201]
+line width: 0.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 36  18 232]
+line width: 0.0
+DEBUG = 0
+turn size: 12, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35   7 235]
+line width: 0.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 48  11 222]
+line width: 0.0
+DEBUG = 0
+turn size: 8, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 48  11 226]
+line width: 0.0
+DEBUG = 0
+turn size: 20, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35   7 235]
+line width: 0.0
+DEBUG = 0
+turn size: 13, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  14 233]
+line width: 0.0
+DEBUG = 0
+turn size: 16, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  14 231]
+line width: 0.0
+DEBUG = 0
+turn size: 5, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 220]
+line width: 0.0
+DEBUG = 0
+turn size: 7, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-16', '20.9424', '32.0739', '0.8278', '-0.0021', '0.0927', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 35  14 231]
+line width: 0.0
+DEBUG = 0
+turn size: 10, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35   6 236]
+line width: 0.0
+DEBUG = 0
+turn size: 15, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  15 218]
+line width: 0.0
+DEBUG = 0
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+turn size: 13, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35  12 235]
+line width: 0.0
+DEBUG = 0
+turn size: 29, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78   7 188]
+line width: 0.0
+DEBUG = 0
+turn size: 11, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 41  17 214]
+line width: 0.0
+DEBUG = 0
+turn size: 1, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 37  10 221]
+line width: 0.0
+DEBUG = 0
+turn size: 16, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  10 219]
+line width: 0.0
+DEBUG = 0
+turn size: 25, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  12 196]
+line width: 0.0
+DEBUG = 0
+turn size: 20, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  11 217]
+line width: 0.0
+DEBUG = 0
+turn size: 19, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 47  10 187]
+line width: 0.0
+DEBUG = 0
+turn size: 15, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  11 203]
+line width: 0.0
+DEBUG = 0
+turn size: 17, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79   9 215]
+line width: 0.0
+DEBUG = 0
+turn size: 22, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79   9 234]
+line width: 0.0
+DEBUG = 0
+turn size: 20, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78   6 207]
+line width: 0.0
+DEBUG = 0
+turn size: 22, img size: (99,640), density: 0.00
+************NextBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-17', '20.9421', '32.0736', '0.9313', '0.0000', '0.1031', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 56   9 226]
+line width: 0.0
+DEBUG = 0
+turn size: 27, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  11 188]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  13 216]
+line width: 0.0
+DEBUG = 0
+turn size: 4, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80   3 236]
+line width: 0.0
+DEBUG = 0
+turn size: 17, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  10 235]
+line width: 0.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  13 221]
+line width: 0.0
+DEBUG = 0
+turn size: 6, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79   9 235]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  12 226]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 87  11 203]
+line width: 0.0
+DEBUG = 0
+turn size: 15, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  11 184]
+line width: 0.0
+DEBUG = 0
+turn size: 24, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 90   9 175]
+line width: 0.0
+DEBUG = 0
+turn size: 20, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+00
+centroid color: [ 80   8 186]
+line width: 0.0
+DEBUG = 0
+turn size: 29, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  10 227]
+line width: 0.0
+DEBUG = 0
+turn size: 20, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 60   8 170]
+line width: 0.0
+DEBUG = 0
+turn size: 30, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 41  19 184]
+line width: 0.0
+DEBUG = 0
+turn size: 24, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-18', '20.9423', '32.0739', '1.0666', '-0.0043', '0.1597', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 35  13 211]
+line width: 0.0
+DEBUG = 0
+turn size: 9, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 56  10 213]
+line width: 0.0
+DEBUG = 0
+turn size: 19, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80   9 165]
+line width: 0.0
+DEBUG = 0
+turn size: 13, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  12 176]
+line width: 0.0
+DEBUG = 0
+turn size: 35, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 96  17 205]
+line width: 0.0
+DEBUG = 0
+turn size: 53, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 99  21 199]
+line width: 0.0
+DEBUG = 0
+turn size: 48, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  11 218]
+line width: 0.0
+DEBUG = 0
+turn size: 53, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78   8 168]
+line width: 0.0
+DEBUG = 0
+turn size: 53, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+afterBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+ dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  11 218]
+line width: 0.0
+DEBUG = 0
+turn size: 45, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 35   7 205]
+line width: 0.0
+DEBUG = 0
+turn size: 39, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 37  14 159]
+line width: 0.0
+DEBUG = 0
+turn size: 42, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  14 166]
+line width: 0.0
+DEBUG = 0
+turn size: 37, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78   8 158]
+line width: 0.0
+DEBUG = 0
+turn size: 53, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  12 197]
+line width: 0.0
+DEBUG = 0
+turn size: 39, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 93  13 189]
+line width: 0.0
+DEBUG = 0
+turn size: 35, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-19', '20.9423', '32.0738', '1.2406', '0.0000', '0.1824', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 79   9 223]
+line width: 0.0
+DEBUG = 0
+turn size: 21, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78   8 157]
+line width: 0.0
+DEBUG = 0
+turn size: 26, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  13 156]
+line width: 0.0
+DEBUG = 0
+turn size: 26, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 41  18 197]
+line width: 0.0
+DEBUG = 0
+turn size: 62, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 47  10 184]
+line width: 0.0
+DEBUG = 0
+turn size: 44, imBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+g size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 93  18 154]
+line width: 0.0
+DEBUG = 0
+turn size: 61, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  12 195]
+line width: 0.0
+DEBUG = 0
+turn size: 53, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  13 223]
+line width: 0.0
+DEBUG = 0
+turn size: 74, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  21 146]
+line width: 0.0
+DEBUG = 0
+turn size: 69, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  18 153]
+line width: 0.0
+DEBUG = 0
+turn size: 178, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 99  25 165]
+line width: 0.0
+DEBUG = 0
+turn size: 166, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  21 147]
+line width: 0.0
+DEBUG = 0
+turn size: 144, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 48  11 232]
+line width: 0.0
+DEBUG = 0
+turn size: 151, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  11 178]
+line width: 0.0
+DEBUG = 0
+turn size: 160, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 92  23 190]
+line width: 0.0
+DEBUG = 0
+turn size: 134, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-20', '20.9424', '32.0747', '1.4458', '0.0000', '0.2012', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 96  22 162]
+line width: 0.0
+DEBUG = 0
+turn size: 125, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 90   9 170]
+line width: 0.0
+DEBUG = 0
+turn size: 119, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 37  10 235]
+line width: 0.0
+DEBUG = 0
+turn size: 113, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 96  24 148]
+line width: 0.0
+DEBUG = 0
+turn size: 122, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  12 237]
+line width: 0.0
+DEBUG = 0
+turn size: 87, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80  12 188]
+line width: 0.0
+DEBUG = 0
+turn size: 112, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 90  11 159]
+line width: 0.0
+DEBUG = 0
+turn size: 114, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  14 220]
+line width: 0.0
+DEBUG = 0
+turn size: 92, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 80   8 188]
+line width: 0.0
+DEBUG = 0
+turn size: 71, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 78  15 224]
+line width: 0.0
+DEBUG = 0
+turn size: 82, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  11 183]
+line width: 0.0
+DEBUG = 0
+turn size: 56, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 41  15 236]
+line width: 0.0
+DEBUG = 0
+turn size: 90, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 92  22 197]
+line width: 0.0
+DEBUG = 0
+turn size: 165, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+49.00
+centroid color: [ 97  28 166]
+line width: 0.0
+DEBUG = 0
+turn size: 160, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 48  12 219]
+line width: 0.0
+DEBUG = 0
+turn size: 146, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-21', '20.9425', '32.0755', '1.6792', '-0.0021', '0.2164', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 79  10 198]
+line width: 0.0
+DEBUG = 0
+turn size: 134, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  12 226]
+line width: 0.0
+DEBUG = 0
+turn size: 107, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 85  19 151]
+line width: 0.0
+DEBUG = 0
+turn size: 115, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 43  15 208]
+line width: 0.0
+DEBUG = 0
+turn size: 222, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  12 171]
+line width: 0.0
+DEBUG = 0
+turn size: 196, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 92  22 197]
+line width: 0.0
+DEBUG = 0
+turn size: 203, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 99  26 157]
+line width: 0.0
+DEBUG = 0
+turn size: 165, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 69  13 192]
+line width: 0.0
+DEBUG = 0
+turn size: 134, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 94  24 169]
+line width: 0.0
+DEBUG = 0
+turn size: 97, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 56  10 208]
+line width: 0.0
+DEBUG = 0
+turn size: 68, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************FalsBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+e,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 29  58 197]
+line width: 0.0
+DEBUG = 0
+turn size: 79, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 97  19 176]
+line width: 0.0
+DEBUG = 0
+turn size: 92, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [101  20 141]
+line width: 0.0
+DEBUG = 0
+turn size: 92, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 93  17 146]
+line width: 0.0
+DEBUG = 0
+turn size: 82, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 79  10 198]
+line width: 0.0
+DEBUG = 0
+turn size: 69, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+data/SJC11-2/paths/test/SJC11-2-robot-2018-07-25-17-52-56.csv
+command index:0
+('2018-07-25-17-53-22', '20.9426', '32.0751', '1.9253', '-0.0021', '0.3040', 18.774000000000001, 10.949000000000002)
+centroid pos: 320.00,49.00
+centroid color: [ 43  17 182]
+line width: 0.0
+DEBUG = 0
+turn size: 50, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [103  27 133]
+line width: 0.0
+DEBUG = 0
+turn size: 50, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 90  12 152]
+line width: 0.0
+DEBUG = 0
+turn size: 66, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 320.00,49.00
+centroid color: [ 48  14 177]
+line width: 0.0
+DEBUG = 0
+turn size: 226, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 1.46,71.90
+centroid color: [  7 144 198]
+line width: 2.0
+DEBUG = 0
+turn size: 296, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 13.81,50.55
+centroid color: [  9 255 216]
+line width: 28.0
+DEBUG = 0
+turn size: 284, img size: (99,640), density: 0.00
+************Next Command index: 1
+************Current Command: F
+***************False,True
+1
+after dwelling
+******speed_angle: 0.392699081699
+Current speed: : 0
+Robot battery percentage: 100.0
+==========
+centroid pos: 28.99,49.97
+centroid color: [  9 254 217]
+line width: 46.0
+DEBUG = 0
+tBattery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
+Battery 0: Full, 100%
